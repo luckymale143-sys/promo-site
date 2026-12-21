@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "slug": "openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-and-wrote-p-mxwqrmuk",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed t",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "sourceName": "The Verge",
+      "date": "2026-12-21T03:55:04.172Z",
+      "tags": [
+        "Tech",
+        "auto"
+      ],
+      "emoji": "⚡",
+      "affiliateEligible": false
+    },
+    {
+      "slug": "tarry-mxwqrmsk",
+      "title": "Tarry",
+      "summary": "Discussion\n            |\n            Link",
+      "sourceUrl": "https://www.producthunt.com/products/tarry",
+      "sourceName": "Product Hunt — The best new products, every day",
+      "date": "2026-12-21T03:55:04.100Z",
+      "tags": [
+        "Products",
+        "auto"
+      ],
+      "emoji": "🎁",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "boop-diary-mxwqrmry",
+      "title": "Boop Diary",
+      "summary": "Discussion\n            |\n            Link",
+      "sourceUrl": "https://www.producthunt.com/products/boop-diary",
+      "sourceName": "Product Hunt — The best new products, every day",
+      "date": "2026-12-21T03:55:04.078Z",
+      "tags": [
+        "Products",
+        "auto"
+      ],
+      "emoji": "🎁",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "35-pc-lego-dc-batman-bruce-wayne-and-the-batsuit-building-toy-350-free-pickup-mxwqrmq3",
+      "title": "35-Pc LEGO DC Batman: Bruce Wayne and the Batsuit Building Toy $3.50 + Free Pickup",
+      "summary": "LEGO DC Batman: Bruce Wayne and the Batsuit 30726 \nhttps://www.target.com/p/lego-dc-...A-94828803",
+      "sourceUrl": "https://slickdeals.net/f/20564613-lego-dc-batman-bruce-wayne-and-the-batsuit-30726-3-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2026-12-21T03:55:04.011Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "12-pk-10ml-gihen-aromatherapy-essential-oil-set-various-scents-6--mxwqrmp6",
+      "title": "12-Pk 10mL Gihen Aromatherapy Essential Oil Set (Various Scents) $6 ",
+      "summary": "Amazon [amazon.com] has the Gihen 12-Piece Essential Oils Set (10mL Bottles) on sale for *$5.99 *($0.50 per bottle) when you apply promo code *KS82YPNA* at checkout. Shipping is free with Prime or on...",
+      "sourceUrl": "https://slickdeals.net/f/20557731-gihen-essential-oils-gift-set-12-scents-x-10ml-bottles-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2026-12-21T03:55:03.978Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "select-accounts-14-oz-amazon-grocery-jellied-cranberry-sauce-035-w-ss-mxwqrmo6",
+      "title": "Select Accounts: 14-Oz Amazon Grocery Jellied Cranberry Sauce $0.35 w/ S&S",
+      "summary": "Amazon [amazon.com] has *14-Oz Amazon Grocery Jellied Cranberry Sauce* for $0.45 - $0.02 when you check out w/ Subscribe & Save = *$0.43*. *Shipping is free* w/ Prime or on $35+ orders.",
+      "sourceUrl": "https://slickdeals.net/f/20565384-14-oz-amazon-grocery-jellied-cranberry-sauce-0-43-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2026-12-21T03:55:03.942Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
       "slug": "rebound-mixtape-mxwgb9h7",
       "title": "Rebound Mixtape",
       "summary": "Discussion\n            |\n            Link",
