@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "slug": "gpt-62-cyber-my4izyw5",
+      "title": "GPT-6.2 Cyber",
+      "summary": "Discussion\n            |\n            Link",
+      "sourceUrl": "https://www.producthunt.com/products/openai",
+      "sourceName": "Product Hunt — The best new products, every day",
+      "date": "2026-12-26T14:39:45.509Z",
+      "tags": [
+        "Products",
+        "auto"
+      ],
+      "emoji": "🎁",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "hyrule-warriors-age-of-imprisonment-switch-2-35-free-pickup-my4izyt9",
+      "title": "Hyrule Warriors: Age of Imprisonment (Switch 2) $35 + Free Pickup",
+      "summary": "Looks like a decent price for a Switch 2 game.  Never played the hyrule series, but my nephews seems to enjoy them.  \n  \nFree shipping with $35+ \n \nhttps://www.target.com/p/hyrule-w...A-94971840",
+      "sourceUrl": "https://slickdeals.net/f/20590818-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-physical-cart-34-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2026-12-26T14:39:45.405Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "refurb-premium-dyson-v10-animal-cordless-vacuum-cleaner-purple-180-free-sh-my4izysr",
+      "title": "(Refurb: Premium) Dyson V10 Animal+ Cordless Vacuum Cleaner (Purple) $180 + Free S&H",
+      "summary": "Dyson, Inc. via Walmart [walmart.com] has *Dyson V10 Animal+ Cordless Vacuum Cleaner (Purple, Restored)* on sale for *$179.99*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on...",
+      "sourceUrl": "https://slickdeals.net/f/20590839-dyson-v10-animal-cordless-vacuum-cleaner-purple-restored-179-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2026-12-26T14:39:45.387Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "cursor-fitness-foldable-walking-pad-treadmill-w-handle-bar-adjustable-incline-85-my4izys9",
+      "title": "CURSOR FITNESS Foldable Walking Pad Treadmill w/ Handle Bar & Adjustable Incline $85 + Free S&H",
+      "summary": "RUNHOME via Amazon [amazon.com] has *CURSOR FITNESS Walking Pad LED Display Treadmill w/ 2%/16% Incline & Handlebar (earth black)* on sale for $109.99 - $25 off when you enter the coupon code...",
+      "sourceUrl": "https://slickdeals.net/f/20554875-cursor-fitness-walking-pad-led-treadmill-w-2-16-incline-84-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2026-12-26T14:39:45.369Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "otterbox-defender-series-pro-xt-case-for-samsung-galaxy-s26-ultra-for-13-free-sh-my4izyfp",
+      "title": "OtterBox Defender Series Pro XT Case for Samsung Galaxy S26 Ultra for $13 + free shipping w/ Prime",
+      "summary": "This OtterBox Defender Series Pro XT case for the Samsung Galaxy S26 Ultra is $13 at Woot, down from $70. It's a dual-layer case with port covers, raised edges around the camera and screen, and wireless charging support. Woot lists it as an app-only deal, with a limit of 3 per customer. Prime members get free shipping. Buy Now at Woot! An Amazon Company\n \n Features\n  \nFits the Samsung Galaxy S26 U",
+      "sourceUrl": "https://www.dealnews.com/Otter-Box-Defender-Series-Pro-XT-Case-for-Samsung-Galaxy-S26-Ultra-for-13-free-shipping-w-Prime/22539964.html?iref=rss-c142",
+      "sourceName": "DealNews - Best Electronic Deals Online - Daily Electronics Deal",
+      "date": "2026-12-26T14:39:44.917Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "jlab-go-air-sport-true-wireless-earbuds-for-20-free-shipping-my4izyel",
+      "title": "JLab Go Air Sport True Wireless Earbuds for $20 + free shipping",
+      "summary": "JLab Go Air Sport true wireless earbuds are $20 at Best Buy, which is $12 off. They have an IP55 sweat-resistant rating, an earhook fit, and 8+ hours of battery per earbud with 24+ more hours from the charging case. My Best Buy members get free shipping on all orders (it's free to join). Buy Now at Best Buy\n \n Features\n  \nUp to 8+ hours of playtime per earbud, plus 24+ more hours from the charging",
+      "sourceUrl": "https://www.dealnews.com/JLab-Go-Air-Sport-True-Wireless-Earbuds-for-20-free-shipping/22539982.html?iref=rss-c142",
+      "sourceName": "DealNews - Best Electronic Deals Online - Daily Electronics Deal",
+      "date": "2026-12-26T14:39:44.877Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
       "slug": "100-openai-chatgpt-egift-card-digital-20-best-buy-promo-egift-card-100--my3xbujv",
       "title": "$100 OpenAI ChatGPT eGift Card (Digital) + $20 Best Buy Promo eGift Card $100 ",
       "summary": "Free $20 Best Buy e-Gift Card with $100 OpenAI ChatGPT gift card purchase \n \nhttps://www.bestbuy.com/product/o...JJG34P787G",
