@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "slug": "google-raises-pixel-11-prices-by-up-to-350-mydxzf7h",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 to $1,199, while the 1TB version now costs $350 more, going from $1,449 to $1,799.\nThis marks yet anoth",
+      "sourceUrl": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "sourceName": "The Verge",
+      "date": "2027-01-02T04:49:09.821Z",
+      "tags": [
+        "Tech",
+        "auto"
+      ],
+      "emoji": "⚡",
+      "affiliateEligible": false
+    },
+    {
+      "slug": "plaud-says-a-hacker-may-have-accessed-your-private-recordings-and-conversations-mydxzf6p",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. \nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion do",
+      "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "sourceName": "The Verge",
+      "date": "2027-01-02T04:49:09.793Z",
+      "tags": [
+        "Tech",
+        "auto"
+      ],
+      "emoji": "⚡",
+      "affiliateEligible": false
+    },
+    {
+      "slug": "grumbo-mydxzf3m",
+      "title": "Grumbo",
+      "summary": "Discussion\n            |\n            Link",
+      "sourceUrl": "https://www.producthunt.com/products/grumbo",
+      "sourceName": "Product Hunt — The best new products, every day",
+      "date": "2027-01-02T04:49:09.682Z",
+      "tags": [
+        "Products",
+        "auto"
+      ],
+      "emoji": "🎁",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "thermomaven-x2-wireless-meat-thermometer-w-2-probes-red-40-free-sh-mydxzf00",
+      "title": "ThermoMaven X2 Wireless Meat Thermometer w/ 2 Probes (Red) $40 + Free S&H",
+      "summary": "Update: This popular offer is still available. \n \nCulinary Innovation via Amazon has *ThermoMaven X2 Wireless Meat Thermometer w/ 2 Probes* (Red) on sale for $69.99 - $30 when you apply promo code...",
+      "sourceUrl": "https://slickdeals.net/f/20604561-thermomaven-x2-wireless-meat-thermometer-w-2-probes-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2027-01-02T04:49:09.552Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "ficovis-mens-wrinkle-resistant-long-sleeve-dress-shirt-various-1250--mydxzeyi",
+      "title": "Ficovis Men's Wrinkle Resistant Long Sleeve Dress Shirt (Various) $12.50 ",
+      "summary": "Ficovis via Amazon [amazon.com] has *Ficovis Men's Wrinkle Resistant Long Sleeve Dress Shirt (Various)* on sale for $19.99 - 50% off when you apply promo code HHATAGY4 at checkout = $9.99 -> *now...",
+      "sourceUrl": "https://slickdeals.net/f/20600346-ficovis-men-s-wrinkle-resistant-long-sleeve-dress-shirt-various-12-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2027-01-02T04:49:09.498Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
+      "slug": "shake-shack-single-shackburger-b1g1-free-valid-thru-14-mydxzex6",
+      "title": "Shake Shack Single ShackBurger B1G1 Free (Valid Thru 1/4)",
+      "summary": "Buy one Single ShackBurger, get one free \n \nOffer only valid for qualifying orders of two (2) Single ShackBurgers placed at a kiosk in-Shack, or for delivery or pick-up via the Shake Shack Mobile App...",
+      "sourceUrl": "https://slickdeals.net/f/20616657-shake-shack-bogo-single-shackburger-through-1-4?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "sourceName": "Slickdeals Frontpage RSS Feed",
+      "date": "2027-01-02T04:49:09.450Z",
+      "tags": [
+        "Deals",
+        "auto"
+      ],
+      "emoji": "💰",
+      "affiliateEligible": true
+    },
+    {
       "slug": "graphify-mydj97sc",
       "title": "Graphify",
       "summary": "Discussion\n            |\n            Link",
